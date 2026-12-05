@@ -1,5 +1,8 @@
 # Workshop: Portfólio no Google Cloud Storage com Terraform
 
+Use esse comandinho no seu bash para configurar o Terraform sem o sudo
+{echo 'export PATH="/c/Users/visitante/Downloads/terraform_1.17.3_windows_amd64:$PATH"' >> ~/.bashrc
+source ~/.bashrc}
 Este projeto demonstra, ao vivo, como criar uma infraestrutura na Google Cloud Platform (GCP) usando Terraform e publicar um portfólio estático em um bucket do Cloud Storage.
 
 Ao final do workshop, o participante terá um site hospedado no Google Cloud Storage e conhecerá os principais conceitos do fluxo de trabalho do Terraform.
